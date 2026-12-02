@@ -98,6 +98,47 @@ document is a draft version. A few things already are added)
 (For Turkish alphabets, use the dotless "I" and "i" and then apply the dot
 accent as described below if applicable.)
 
+Greek alphabets are 0x_4__ and 0x_5__, and Cyrillic alphabets are 0x_6__
+and 0x_7__ (in all cases, alphabets that can be made uppercase and
+lowercase are always have the low byte in the same range as ASCII uppercase
+and lowercase alphabets.)
+
+The basic Greek alphabets are as follows:
+  0x2441 = Alpha
+  0x2442 = Beta
+  0x2443 = Gamma
+  0x2444 = Delta
+  0x2445 = Epsilon
+  0x2446 = Zeta
+  0x2447 = Eta
+  0x2448 = Theta
+  0x2449 = Iota
+  0x244A = Kapaa
+  0x244B = Lambda
+  0x244C = Mu
+  0x244D = Nu
+  0x244E = Xi
+  0x244F = Omicron
+  0x2450 = Pi
+  0x2451 = Rho
+  0x2452 = Sigma
+  0x2453 = Tau
+  0x2454 = Upsilon
+  0x2455 = Phi
+  0x2456 = Chi
+  0x2457 = Psi
+  0x2458 = Omega
+  0x2545 = Epsilon (variant)
+  0x2548 = Theta (variant)
+  0x254D = Sampi (new)
+  0x254E = Sampi (old)
+  0x254F = Qoppa
+  0x2550 = Digamma
+  0x2553 = San
+  0x2554 = Tsan
+  0x2556 = Heta
+  0x2557 = Sho
+
 (TODO: add Greek and Cyrillic alphabets, including the variants of some of
 the Greek alphabets)
 
