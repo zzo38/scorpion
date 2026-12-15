@@ -69,4 +69,6 @@ Single controls:
 <1B 23 23 40> Representation of uninterpreted transparent control 0x00
 <1B 23 23 41> Representation of uninterpreted transparent control 0x1B
 <1B 23 23 42> Representation of uninterpreted transparent control 0x7F
+<1B 23 23 43> Secure delimiter (major)
+<1B 23 23 44> Secure delimiter (minor)
 
